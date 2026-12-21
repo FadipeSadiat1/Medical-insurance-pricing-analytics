@@ -36,7 +36,11 @@ This project analyzes 1,338 medical insurance records to answer six business que
 
 Fields: `Age`, `Gender`, `BMI`, `Children`, `Discount_eligibility`, `Region`, `Expenses`, `Premium`.
 
-Source: Kaggle medical insurance dataset. **Add the original Kaggle dataset URL and check its license before publishing the raw workbook.** Monetary units and coverage periods were not verified.
+### Dataset Source
+
+The dataset used in this project was obtained from Kaggle.
+- **Dataset:** Medical Insurance Dataset
+- **Source:** [View Original Dataset on Kaggle](https://www.kaggle.com/datasets/imtkaggleteam/health-insurance-dataset)
 
 ## Findings by business question
 
