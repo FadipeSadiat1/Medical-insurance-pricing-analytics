@@ -36,14 +36,13 @@ This project analyzes 1,338 medical insurance records to answer six business que
 
 Fields: `Age`, `Gender`, `BMI`, `Children`, `Discount_eligibility`, `Region`, `Expenses`, `Premium`.
 
-### Dataset Source
+### Dataset Source and License
 The dataset used in this project was obtained from Kaggle.
 - **Source:** [Health Insurance Dataset on Kaggle](https://www.kaggle.com/datasets/imtkaggleteam/health-insurance-dataset)
 - **Records analyzed:** 1,338
 - **Features:** 8
-- **License:** Pending verification from the original dataset page
-
-The dataset was analyzed using Python and SQLite to investigate premium calculation patterns, medical expenses, customer segmentation, and business insights.
+- **License:** MIT License (as displayed on the Kaggle dataset page)
+The dataset was used for educational and portfolio purposes to investigate medical insurance expenses, premium calculation patterns, and customer segmentation using Python and SQL.
 
 ## Findings by business question
 
